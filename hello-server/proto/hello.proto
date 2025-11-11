@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+//生成位置:./service;定义最后生成的go文件的包名
+option go_package = ".;service";
+
+ service SayHello{
+    rpc SayHello(HelloRequest) returns (HelloResponse) {}
+ }
+ //定义请求参数
+ //赋值是位置1
+ message HelloRequest{
+    string requestName = 1;
+ }
+ //定义响应参数
+ message HelloResponse{
+    string responseMsg = 1;
+ }
